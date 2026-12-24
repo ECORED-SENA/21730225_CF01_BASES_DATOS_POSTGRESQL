@@ -114,7 +114,7 @@
       p.mb-5 Además de los entornos #[i Linux], PostgreSQL dispone de instaladores oficiales para el sistema operativo Windows, los cuales automatizan gran parte del proceso de instalación y configuración inicial. A continuación, se presenta un recurso audiovisual que explica paso a paso el procedimiento para instalar PostgreSQL en Windows, realizar la configuración inicial y ejecutar los primeros comandos mediante la consola #[b psql].
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/uyKzeChOAgo?si=Pw4ep5NyZH-NL4AU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/0Ipw7Zgt05w?si=rJ4M2fMS5fRyDjTb" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption.fit___figcaption-video Video. Bases de datos con PostgreSQL
       p.mb-0 Este procedimiento permite disponer de un entorno local completamente funcional para iniciar el desarrollo, la administración y las pruebas de bases de datos utilizando PostgreSQL.
       Separador

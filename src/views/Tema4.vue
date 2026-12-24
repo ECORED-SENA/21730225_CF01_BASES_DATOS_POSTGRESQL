@@ -76,7 +76,7 @@
           figure.mb-2.d-none.d-xl-block(data-aos="fade-left")
             img(src='@/assets/curso/temas/t1/img17.svg', alt='' style="width: 70px")
           p.mb-0 Por su parte, el tipo #[b #[i ARRAY]] permite almacenar colecciones de valores del mismo tipo en una única columna. Esta funcionalidad resulta útil cuando se requiere representar listas simples sin necesidad de crear tablas adicionales. Durante el diseño físico de las tablas también es necesario definir el comportamiento de las columnas cuando una instrucción de inserción no proporciona un valor o cuando la información es desconocida.
-      AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in").mb-5
+      AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul" data-aos="zoom-in").mb-5
         .row.align-items-center.justify-content-center(titulo="JSONB").ajuste-cajaAcordion.ajuste-vineta
           .col-xl-9.mb-4.mb-lg-0
             p.mb-0 Almacena documentos JSON en formato binario optimizado, permitiendo indexar atributos internos y realizar consultas eficientes sobre datos semiestructurados.

@@ -87,8 +87,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t2/img8.png", alt="" style="width: 350px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Abstracción conceptual").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Se analizan las operaciones de la empresa y se identifican dos entidades principales: #[b VEHÍCULO] (Placa, Modelo y Capacidad) y #[b CONDUCTOR] (Cédula, Nombre y Licencia).
             .row(titulo="Identificación de la clave primaria").ajuste-cajaAcordion.ajuste-vineta

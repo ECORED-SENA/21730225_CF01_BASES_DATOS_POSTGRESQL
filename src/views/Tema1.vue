@@ -111,8 +111,8 @@
             .col-xl-auto(data-aos="fade-right")
               figure.d-none.d-xl-block
                 img(src="@/assets/curso/temas/t1/img11.png", alt="" style="width: 350px").m-auto
-            .col-xl
-              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+            .col-xl(data-aos="fade-left")
+              AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
                 .row(titulo="Inicialización y escucha").ajuste-cajaAcordion.ajuste-vineta
                   p.mb-3 Al iniciar el servicio, el proceso maestro postgres se carga en memoria, asigna los segmentos de memoria compartida y entra en estado de escucha sobre un puerto de red específico, que de forma predeterminada corresponde al #[b 5432].
                 .row(titulo="Creación de procesos (<i>forking</i>)").ajuste-cajaAcordion.ajuste-vineta
@@ -281,8 +281,8 @@
         .col-xl-auto(data-aos="fade-right")
           figure.d-none.d-xl-block
             img(src="@/assets/curso/temas/t1/img28.png", alt="" style="width: 400px").m-auto
-        .col-xl
-          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="fade-left")
+        .col-xl(data-aos="fade-left")
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
             .row(titulo="Herramienta de consultas (<i>Query Tool</i>)").ajuste-cajaAcordion.ajuste-vineta
               p.mb-3 Proporciona un editor de código SQL con autocompletado, resaltado de sintaxis y opciones de formateo automático para facilitar la escritura y ejecución de consultas.
             .row(titulo="Análisis del plan de ejecución").ajuste-cajaAcordion.ajuste-vineta
